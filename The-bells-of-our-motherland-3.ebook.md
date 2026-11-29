@@ -136,7 +136,7 @@ The Tandem Switching Centers (TSC) Trạm Chuyển mạch Trung kế sử dụng
 
 
 <p align="center">
-
+Pleiku
 <img src="hinh/REL-2600 is a tropospheric scatter (troposcatter) radio communications system manufactured by Radio Engineering Laboratories (REL)/10714465165_0691bbb4e3_b.jpg" alt="">
 </p>
 
@@ -165,13 +165,13 @@ The Tandem Switching Centers (TSC) Trạm Chuyển mạch Trung kế sử dụng
 
 
 <p align="center">
-
+Phú Lâm
 <img src="hinh/REL-2600 is a tropospheric scatter (troposcatter) radio communications system manufactured by Radio Engineering Laboratories (REL)/REL2600Dual.jpg" alt="">
 </p>
 
 
 <p align="center">
-
+Phú Lâm 
 <img src="hinh/REL-2600 is a tropospheric scatter (troposcatter) radio communications system manufactured by Radio Engineering Laboratories (REL)/REL2600Quad.jpg" alt="">
 </p>
 

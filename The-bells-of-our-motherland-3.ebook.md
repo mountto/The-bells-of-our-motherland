@@ -243,7 +243,11 @@ Tổng đài Crossbar switch GTE/Hitachi  XB PBX  GTX-400
 </p>
 
 
-
+<p align="center">
+Tại Long Bình.
+Cpl Robert Cecchini with communication equipment at Long Binh.  Equipment AWA R5232 (HF Receiver), Collins  R401 (HF Receiver) and AWA 4FJ (VHF Bearer to Saigon).   Photo supplied by Gary Grayson [Apr 1968]
+<img src="hinh/Uc/110Sigs_21-20_Cpl-Cecchini_R5232_R391_4FJ_Bearer to Saigon_Apr_1968_AG.jpg" alt="">
+</p>
 
 
 

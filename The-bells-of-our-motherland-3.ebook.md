@@ -135,6 +135,114 @@ The Tandem Switching Centers (TSC) Trạm Chuyển mạch Trung kế sử dụng
 
 
 
+<p align="center">
+
+<img src="hinh/REL-2600 is a tropospheric scatter (troposcatter) radio communications system manufactured by Radio Engineering Laboratories (REL)/10714465165_0691bbb4e3_b.jpg" alt="">
+</p>
+
+<p align="center">
+
+<img src="hinh/REL-2600 is a tropospheric scatter (troposcatter) radio communications system manufactured by Radio Engineering Laboratories (REL)/110Sigs-40.jpg" alt="">
+</p>
+
+
+<p align="center">
+
+<img src="hinh/REL-2600 is a tropospheric scatter (troposcatter) radio communications system manufactured by Radio Engineering Laboratories (REL)/16638969920_d699e51083_o.jpg" alt="">
+</p>
+
+
+<p align="center">
+
+<img src="hinh/REL-2600 is a tropospheric scatter (troposcatter) radio communications system manufactured by Radio Engineering Laboratories (REL)/16826347115_5f6d1321b5_o.jpg" alt="">
+</p>
+
+
+<p align="center">
+
+<img src="hinh/REL-2600 is a tropospheric scatter (troposcatter) radio communications system manufactured by Radio Engineering Laboratories (REL)/FB_IMG_1795887600637.jpg" alt="">
+</p>
+
+
+<p align="center">
+
+<img src="hinh/REL-2600 is a tropospheric scatter (troposcatter) radio communications system manufactured by Radio Engineering Laboratories (REL)/REL2600Dual.jpg" alt="">
+</p>
+
+
+<p align="center">
+
+<img src="hinh/REL-2600 is a tropospheric scatter (troposcatter) radio communications system manufactured by Radio Engineering Laboratories (REL)/REL2600Quad.jpg" alt="">
+</p>
+
+
+
+<p align="center">
+
+<img src="" alt="">
+</p>
+
+
+<p align="center">
+
+<img src="" alt="">
+</p>
+
+
+<p align="center">
+
+<img src="" alt="">
+</p>
+
+
+<p align="center">
+
+<img src="" alt="">
+</p>
+
+<p align="center">
+
+<img src="" alt="">
+</p>
+
+
+
+<p align="center">
+
+<img src="" alt="">
+</p>
+
+
+
+<p align="center">
+
+<img src="" alt="">
+</p>
+
+
+
+<p align="center">
+
+<img src="" alt="">
+</p>
+
+
+<p align="center">
+
+<img src="" alt="">
+</p>
+
+
+
+<p align="center">
+
+<img src="" alt="">
+</p>
+
+
+
+
+
 
 
 

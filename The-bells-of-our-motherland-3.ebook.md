@@ -176,40 +176,42 @@ The Tandem Switching Centers (TSC) Trạm Chuyển mạch Trung kế sử dụng
 </p>
 
 
+Da Nang
+
 
 <p align="center">
 
-<img src="" alt="">
+<img src="hinh/GTE/GTE - Hitachi  XB PBX  GTX-400/915078923_41708245315440802_4782603783447529063_n.jpg" alt="">
 </p>
 
 
 <p align="center">
 
-<img src="" alt="">
+<img src="hinh/GTE/GTE - Hitachi  XB PBX  GTX-400/915220450_41708245618774105_4846026487070164939_n.jpg" alt="">
 </p>
 
 
 <p align="center">
 
-<img src="" alt="">
+<img src="hinh/GTE/GTE - Hitachi  XB PBX  GTX-400/915319716_41708245748774092_6318071551899560235_n.jpg" alt="">
 </p>
 
 
 <p align="center">
 
-<img src="" alt="">
+<img src="hinh/GTE/GTE - Hitachi  XB PBX  GTX-400/915350289_41708246285440705_8223098625870647129_n.jpg" alt="">
 </p>
 
 <p align="center">
 
-<img src="" alt="">
+<img src="hinh/GTE/GTE - Hitachi  XB PBX  GTX-400/915457422_41708246675440666_5071415429431140582_n.jpg" alt="">
 </p>
 
 
 
 <p align="center">
 
-<img src="" alt="">
+<img src="hinh/GTE/GTE - Hitachi  XB PBX  GTX-400/915716711_41708245195440814_6793779575231634771_n.jpg" alt="">
 </p>
 
 

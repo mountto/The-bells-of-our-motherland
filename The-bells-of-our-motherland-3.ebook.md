@@ -253,6 +253,20 @@ Cpl Robert Cecchini with communication equipment at Long Binh.  Equipment AWA R5
 
 
 
+<p align="center">
+E513 Transmitter tại Vũng Tàu 
+<img src="hinh/Uc/110Sigs_Story16-8_E513-Tx_1971_AWM-Ext-71-0751-VN.jpg" alt="">
+</p>
+
+<p align="center">
+
+<img src="hinh/Uc/FB_IMG_1795285926696.jpg" alt="">
+</p>
+
+
+
+
+
 
 
 Mùa thu năm 1961:

@@ -16,6 +16,10 @@ A. Mạng dân sự
 • ITT Pentaconta PC-1000 (Pháp/Bỉ): Cuối thập niên 1960 – đầu 1970, để giải quyết bài toán quá tải và chuẩn bị cho quay số tự động đường dài (STD), Bưu điện Sài Gòn đưa vào vận hành tổng đài Crossbar Pentaconta tại Bưu điện Trung tâm Sài Gòn (125 Hai Bà Trưng / Nguyễn Du). Pentaconta đóng vai trò vừa là tổng đài nội hạt dung lượng lớn, vừa là tổng đài quá giang (Tandem/Toll) liên kết với tuyến truyền dẫn viba trục Bắc – Nam (tới Cần Thơ, Biên Hòa, Nha Trang, Đà Nẵng).
 
 
+Nhân viên bưu điện Việt Nam chuẩn bị gửi ảnh bằng đường dây điện tín, Bưu điện Sài Gòn, đầu những năm 1970.
+
+
+
 
 B. Mạng quân sự
 

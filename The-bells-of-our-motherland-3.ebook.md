@@ -18,6 +18,8 @@ A. Mạng dân sự
 
 Nhân viên bưu điện Việt Nam chuẩn bị gửi ảnh bằng đường dây điện tín, Bưu điện Sài Gòn, đầu những năm 1970.
 
+Máy truyền ảnh Model 6000 dùng để gửi ảnh – năm 1967
+
 
 
 
